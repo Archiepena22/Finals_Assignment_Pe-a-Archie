@@ -1,6 +1,7 @@
 import { useContext } from 'react'
 import { NavLink } from 'react-router-dom'
-import { ThemeContext, Theme } from '../context/ThemeContext'
+import { ThemeContext } from '../context/ThemeContext'
+import type { Theme } from '../context/ThemeContext'
 
 export default function Navbar() {
   const themeContext = useContext(ThemeContext)
