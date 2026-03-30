@@ -11,11 +11,11 @@ export default function ContactInfo() {
       <div className="info-grid">
         <div>
           <p className="info-label">Email</p>
-          <p>archie.pena@example.com</p>
+          <p>penaarchie000@example.com</p>
         </div>
         <div>
           <p className="info-label">Phone</p>
-          <p>+63 912 345 6789</p>
+          <p>+63 991-630-1008</p>
         </div>
         <div>
           <p className="info-label">Location</p>

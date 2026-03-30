@@ -1,4 +1,24 @@
+import { useContext } from 'react'
+import { ThemeContext } from '../context/ThemeContext'
+
 export default function HeroSection() {
+  const themeContext = useContext(ThemeContext)
+
+  if (!themeContext) {
+    throw new Error('ThemeContext is not available')
+  }
+
+  const { theme } = themeContext
+
+  const themeLabel =
+    theme === 'midnight'
+      ? 'Midnight'
+      : theme === 'emerald'
+        ? 'Emerald'
+        : theme === 'solar'
+          ? 'Solar'
+          : 'Light'
+
   return (
     <section className="hero">
       <div>
@@ -19,6 +39,7 @@ export default function HeroSection() {
           Exploring routing, forms, and component design while shipping small
           products every week.
         </p>
+        <p className="theme-note">Active theme: {themeLabel}</p>
         <div className="chip-row">
           <span className="chip">Vite</span>
           <span className="chip">Router</span>

@@ -15,7 +15,7 @@ export default function BioSection() {
       <div className="bio-card">
         <h3>Quick Profile</h3>
         <ul>
-          <li>Location: Quezon City</li>
+          <li>Location: Muntinlupa City</li>
           <li>Focus: React + TypeScript</li>
           <li>Tools: Vite, Figma, Git</li>
         </ul>
